@@ -7,7 +7,7 @@
 
 :root{
   --bg:#0d0f0b;--bg-2:#13160f;--panel:#151912;--line:rgba(236,230,216,.13);--line-2:rgba(236,230,216,.3);
-  --ink:#ece6d8;--muted:#aaa592;--dim:#7c7a6c;
+  --ink:#ece6d8;--muted:#aaa592;--dim:#8a897c;
   --accent:#9cc7a4;--warm:#d9a35a;--sand:#d9c9a3;
   color-scheme:dark;
 }
